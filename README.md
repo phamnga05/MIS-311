@@ -4,7 +4,8 @@
 ---
 
 ## Personal Information
-* **Student Name:** Pham Nga
+* **Student Name:** Pham Thi Thanh Nga
+* **IRN:** 2332300275
 * **Course:** MIS 311 - Introduction to Business Analytics
 * **Institution:** Eastern International University (EIU) - Becamex Business School
 
