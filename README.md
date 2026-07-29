@@ -3,21 +3,21 @@
 
 ---
 
-## 👤 Personal Information
+## Personal Information
 * **Student Name:** Pham Nga
 * **Course:** MIS 311 - Introduction to Business Analytics
 * **Institution:** Eastern International University (EIU) - Becamex Business School
 
 ---
 
-## 🎯 Course Goals & Personal Objectives
+## Course Goals & Personal Objectives
 * Master fundamental business analytics techniques using Excel and Python.
 * Develop skills in data cleaning, data visualization, and statistical interpretation.
 * Build a professional GitHub portfolio for future career opportunities in Business Analytics.
 
 ---
 
-## 📊 Data Analysis & Visualizations
+## Data Analysis & Visualizations
 
 ### 1. Test Scores by Parental Level of Education
 ![Parental Education Scores](parental_education_scores.jpg)
@@ -37,7 +37,7 @@
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 * `Student_Performance_Cleaned.xlsx` - Cleaned dataset with processed PivotTables and PivotCharts.
 * `parental_education_scores.jpg` - Visual chart representing test scores grouped by parental education.
 * `race_ethnicity_scores.jpg` - Visual chart representing test scores grouped by race/ethnicity.
